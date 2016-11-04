@@ -8,6 +8,7 @@ First of all, you should install the dependencies. The only true dependency is C
 - Sympy
 - Dill
 - Latex
+- Python-docx
 
 Download all files from the repository and run main.py (python main.py). You should now be able to open the browser and access 127.0.0.1:8080.
 
