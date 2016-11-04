@@ -35,6 +35,6 @@ Move the mouse to the top blue bar. To open the example file click open. It will
 - **#code [label]** | **[text code]** **(Alt+C)** Add Python code
 - **(Alt+I)** Add image
 - **{{pyObj}}** Inline python object evaluation.
-- **\*[text]\*** Italicize the text.
+- **\*[text]*** Italicize the text.
 
 
