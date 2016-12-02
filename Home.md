@@ -38,3 +38,6 @@ Move the mouse to the top blue bar. To open the example file click open. It will
 - \*[text]\* Italicize the text.
 - \*\*[text]\*\* Make the text bold.
 - \*\*\*[text]\*\*\* Italicize and make the text bold.
+- **\eq{label}** Reference an equation in the text
+- **\fig{label}** Reference a figure in the text
+- **sec{label}** Reference a section in the text
