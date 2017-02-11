@@ -19,6 +19,8 @@ There are several libraries used in the WillNotebook. Here are some and why they
 - CherryPy - Used as the server that serves the WillNotebook's page and does all the backend stuff;
 - Python-docx - Used for exporting .will files into .docx files;
 - Browser - Included in the Brython project, it is used for dynamically creating the document in the page and calling some javascript code;
-- Random - Used for generating section IDs for running several documents at the same time.
-- OS - Used to call external software, like using LaTeX for creating the citations and references.
+- Random - Used for generating section IDs for running several documents at the same time;
+- OS - Used to call external software, like using LaTeX for creating the citations and references;
+- Dill - It's used to save the code state. For example, you won't need to rerun your python code cells to use the variables and results after opening a document;
+- Sympy - It's used to generate LaTeX output and solve the equations in the document.
 
