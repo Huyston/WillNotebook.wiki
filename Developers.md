@@ -1,4 +1,4 @@
-# WillNotebook's archtecture
+# WillNotebook's Architecture
 
 main.py - The Python server that does all the interpretation of the input cells. It's responsible for creating, saving, loading and interpreting the input cells.
 
